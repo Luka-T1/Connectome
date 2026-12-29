@@ -1,8 +1,8 @@
-# connectome-gnn
+# Connectome
 
 Graph neural networks (GCN and GraphSAGE, plain PyTorch) that classify neurons and predict missing synapses in the *C. elegans* connectome.
 
-![CI](https://github.com/Luka-T1/connectome-gnn/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Luka-T1/Connectome/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CPU-ee4c2c)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
