@@ -11,7 +11,7 @@ Graph neural networks (GCN and GraphSAGE, plain PyTorch) that classify neurons a
 
 The screenshot is `docs/assets/connectome.html`, a self-contained page (no CDN, works offline) with colour-by true type / predicted type / correct-vs-wrong, layer toggles, search and zoom. The predictions are out-of-fold, so every neuron is scored by a model that never saw its label.
 
-## Why this is interesting
+## Background
 
 *C. elegans* is the only animal whose whole nervous system has been mapped synapse by synapse: 302 neurons in the hermaphrodite, wired by directed chemical synapses and symmetric gap junctions. It is small enough to run on a laptop yet it is real biology, which makes it a clean testbed for a question neuroscience cares about: how much of a neuron's role (sensory, inter, motor) and of its connectivity is predictable from wiring alone? Graph neural networks are a natural tool, and a connectome is a useful stress test because it is tiny, heterogeneous (two edge types) and noisy.
 
@@ -102,14 +102,4 @@ Here GraphSAGE has the highest mean, ahead of the directed Adamic-Adar score. Un
 - Hamilton, Ying, Leskovec (2017). Inductive representation learning on large graphs. NeurIPS.
 - Adamic, Adar (2003). Friends and neighbors on the web. Social Networks 25.
 
-## Future ideas
-
-- Curated WormAtlas / NeuronID cell classes and neurotransmitter labels; the Cook et al. 2019 connectome.
-- Synapse-weight regression.
-- Hyperparameter search, attention and multi-relational variants, node-embedding baselines.
-- Cross-dataset generalisation (other hermaphrodite/male or developmental stages).
-
-## Roadmap / Releases
-
-- **v0.1.0** (current): data pipeline, GCN/GraphSAGE, baselines, two tasks, CLI, interactive HTML, CI.
-- **v0.2.0** (next): directed link prediction (done, on `main`), curated labels, hyperparameter sweeps, significance tests across more seeds.
+Planned work is tracked in the [issues](https://github.com/Luka-T1/Connectome/issues).
